@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Vritikka
+# 👋 Hi, I’m Vritika
 
 🎯 **Aspiring Data Analyst | Power BI | SQL | Excel**  
 

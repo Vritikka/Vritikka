@@ -19,18 +19,12 @@ I am an Economics graduate with 3+ years of experience in operations and custome
 - **Analytics:** DAX, Power Query  
 - **Tools:** Git, GitHub
 
----
-
-## 📌 Featured Project
-### 📊 Power BI E-Commerce Sales Dashboard
-Interactive dashboard analyzing sales, profit, customers, and categories.  
-👉 Check it out in my repositories!
 
 ---
 
 ## 📫 Let’s Connect
 - 🔗 LinkedIn: https://linkedin.com/in/vritika-malik-84317a22
-- 📧 Email: vritikkamalikk@gmail.com
+- 📧 Email: vritikamalik9@gmail.com
 
 ---
 
